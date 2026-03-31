@@ -1,0 +1,79 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Discover PosturePro&#39;s smart posture corrector — a premium eCommerce product page designed to help screen-heavy users retrain their body through vibration feedback. Shop now.
+
+### Technology
+https://example.com/technology
+Explore the science behind PosturePro&#39;s vibration feedback system — an ecommerce product page design built around real biomechanics and cutting-edge wearable health technology. Learn more.
+
+### Results & Trust
+https://example.com/results
+See verified results, medical-style trust elements, and social proof on the most credible ecommerce product page for posture correction. Your transformation starts with evidence. Explore now.
+
+### Contact
+https://example.com/contact
+Have questions about our ecommerce product page or PosturePro device? Reach our wellness-tech support team directly — we&#39;re here to help you invest in your health with confidence. Get in touch.
+
+### Products
+https://example.com/products
+Our Products - PosturePro
+
+### Cart
+https://example.com/cart
+Your Cart
+
+### Checkout
+https://example.com/checkout
+Checkout
+
+### Login
+https://example.com/login
+Customer Login
+
+### Account
+https://example.com/account
+My Account
+
+### Order Success
+https://example.com/order-success
+Thank you for your order
+
+### Product Detail
+https://example.com/product/:slug
+Product Details - PosturePro
+
+### Category
+https://example.com/category/:slug
+Products - PosturePro
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
