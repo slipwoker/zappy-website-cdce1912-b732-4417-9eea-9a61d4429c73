@@ -11028,11 +11028,10 @@ main,
 /* ==END ZAPPY V2 E-COMMERCE THEME CSS== */
 
 /* Legal Pages Content Styles */
-
-/* Legal Pages Content Styles */
 .legal-page-content {
-  padding: 60px 0;
+  padding: 120px 0 60px;
   min-height: 60vh;
+  color: #f5f5f5;
 }
 
 .legal-page-content .container {
@@ -11048,7 +11047,7 @@ main,
 }
 
 .legal-page-content .last-updated {
-  color: #666;
+  color: #999;
   margin-bottom: 2rem;
   font-style: italic;
 }
@@ -11080,20 +11079,39 @@ main,
   line-height: 1.6;
 }
 
-.legal-page-content .contact-box {
-  background: rgba(0, 0, 0, 0.03);
+.legal-page-content .contact-box,
+.legal-page-content .contact-info {
+  background: rgba(255, 255, 255, 0.05);
   padding: 1.5rem;
   border-radius: 8px;
   margin-top: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.legal-page-content .contact-box a {
+.legal-page-content .contact-box a,
+.legal-page-content .contact-info a {
   color: inherit;
   text-decoration: underline;
 }
 
-.legal-page-content .contact-box a:hover {
+.legal-page-content .contact-box a:hover,
+.legal-page-content .contact-info a:hover {
   opacity: 0.8;
+}
+
+.legal-page-content .important-notice,
+.legal-page-content .legal-reference {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  border-left: 4px solid currentColor;
+}
+
+[dir="rtl"] .legal-page-content .important-notice,
+[dir="rtl"] .legal-page-content .legal-reference {
+  border-left: none;
+  border-right: 4px solid currentColor;
 }
 
 
